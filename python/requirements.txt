@@ -2,5 +2,5 @@
 transformers==5.26.0
 torch==2.14.1
 onnxruntime==1.32.0
-numpy==2.5.3
+numpy==2.5.5
 huggingface_hub==2.4.0
